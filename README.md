@@ -70,6 +70,8 @@ Execute the following command in the terminal:
 
 streamlit run App.py
 
+Click Ctrl + C for stopping the application.
+
 Step 5: Operate the Application
 
 Open the application using the local URL displayed in the terminal, usually http://localhost:8501.
